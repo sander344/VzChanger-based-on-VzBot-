@@ -1,13 +1,18 @@
 # VzChanger-based-on-VzBot-
 This is a project not official from VzBoT
+
 with time this will be updated 
 
 
 bom
 Printed version important! 
+
 1.5×5 (diameter×length) cylindrical pins: form the grooves of the Maxwell coupling (×6)
+
 3×6 (diameter×length) round-head pins: form the balls of the Maxwell coupling (3 per hotend)
+
 5×40 (diameter×length) threaded round-head pin: mounted on the dock to spread open the extruder swing arm (1 per dock) cutted m5 bolt
+
 this can be change for testing >>>> 6×4 (diameter×thickness) N52 magnets: attach the hotend module to the print head and dock (4 per hotend, 2 per dock, 4 on the print head)
 
 Parts Extruder
@@ -27,3 +32,4 @@ micro switch
 
 
 VzChanger
+  
